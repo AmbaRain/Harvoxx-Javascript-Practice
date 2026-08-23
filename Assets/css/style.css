@@ -1,0 +1,8 @@
+.Scholar_Form .inputs {
+  display: flex;
+  flex-wrap: wrap;
+}
+.Scholar_Form .inputs input {
+  width: 1000px;
+  margin-bottom: 5%;
+}

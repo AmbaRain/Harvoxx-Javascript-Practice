@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Reign_Tech javascript Form</title>
+  </head>
+  <body>
+    <section class="Scholar_Form">
+      <h1>Reign_Tech Scholarship</h1>
+      <p>
+        Welcome to the Reign Tech Scholarship application forum please fill the
+        form below.
+      </p>
+      <p>INSTRUCTIONS</p>
+      <ul>
+        <li>Only applicants below 18 can fill the form.</li>
+        <li>Applicants must be in 200lv.</li>
+      </ul>
+      <div class="inputs">
+        <p>Name</p>
+        <input type="text" />
+        <p>School</p>
+        <input type="text" />
+        <p>Level</p>
+        <input type="text" />
+        <p>Age</p>
+        <input type="text" onclick="" />
+      </div>
+    </section>
+    <section class="javaScript">
+      <!-- Javascript can also be used on the onclick attribute found in the button element.
+     by the way this type of comment is called a multiline comment. -->
+      <button title="good job" onclick="alert('You afre a failure');">
+        Text me
+      </button>
+      <button
+        onclick="
+      console.log(`Cart quantity: ${cartQuant}`);
+      "
+      >
+        Show Quantity
+      </button>
+      <button
+        onclick="
+      cartQuant = cartQuant + 1;
+      console.log(`Cart Quantity: ${cartQuant}
+      `);
+      "
+      >
+        Add Too Cart
+      </button>
+      <button
+        onclick="
+      cartQuant = cartQuant + 2;
+      console.log(`Cart quantity: ${cartQuant}
+      `);
+      "
+      >
+        +2
+      </button>
+      <button
+        onclick="
+      cartQuant = cartQuant + 3;
+      console.log(`Cart quantity: ${cartQuant}
+      `);
+      "
+      >
+        +3
+      </button>
+      <button
+        onclick="
+      cartQuant = cartQuant * 0;
+       console.log(`Cart quantity Reset To ${cartQuant}
+      `);
+     "
+      >
+        Reset Button
+      </button>
+
+      <p>My Javascript <button>Text me</button> journey</p>
+    </section>
+    <section class="methodTest">
+      <h2 id="heading" class="info">My Javascript first method.</h2>
+      <div id="output"></div>
+      <ul id="myList">
+        <li>
+          myList
+        </li>
+      </ul>
+      <button id="newE">click here boy!!!!!</button>
+    </section>
+    <script src="./javascript/script.js"></script>
+    <script src="./javascript/objects_practice.js"></script>
+    <script src="./javascript/function_loops.js"></script>
+    <script src="./javascript/method_DOM.js"></script>
+  </body>
+</html>
